@@ -120,4 +120,4 @@ Specifications and feature lists (in German): [hardware](hardware/opncap_v0.3/sp
 
 The intended licensing is **GPL-2.0-or-later** for the QMK-derived firmware and **Apache-2.0** for everything else, as stated in the SPDX header of each file ([details](software/docs/licensing.md)). The root [`LICENSE`](LICENSE) file still contains the MIT text; this is not resolved yet.
 
-opncap is an independent project and is not affiliated with Anthropic, OpenAI or any keyboard vendor.
+opncap is an independent project, not affiliated with or endorsed by Anthropic or OpenAI. Product names are trademarks of their respective owners.
